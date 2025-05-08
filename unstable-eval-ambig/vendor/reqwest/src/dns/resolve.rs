@@ -47,8 +47,6 @@ impl DynResolver {
 
 impl Service<HyperName> for DynResolver {
     type Response = Addrs;
-    type Error = BoxError;
-    type Future = Resolving;
 
     fn poll_ready(&mut self, _: &mut Context<'_>) -> Poll<Result<(), Self::Error>> {
         panic!("minimization")
