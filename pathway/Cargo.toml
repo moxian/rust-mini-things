@@ -1,0 +1,28 @@
+# cargo-features = ["profile-rustflags"]
+
+[package]
+name = "pathway"
+version = "0.27.1"
+edition = "2021"
+publish = false
+rust-version = "1.88"
+license = "BUSL-1.1"
+
+[lib]
+name = "pathway_engine"
+
+[dependencies]
+differential-dataflow = { path = "./external/differential-dataflow" }
+
+
+[profile.dev]
+opt-level = 3
+debug = "line-tables-only"
+
+[profile.profiling]
+inherits = "release"
+debug = "line-tables-only"
+
+[profile.debugging]
+inherits = "dev"
+debug = "full"

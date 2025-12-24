@@ -1,0 +1,19 @@
+[package]
+
+name = "differential-dataflow"
+version = "0.12.0"
+authors = ["Frank McSherry <fmcsherry@me.com>"]
+
+description = "An incremental data-parallel dataflow platform"
+
+# These URLs point to more information about the repository
+documentation = "https://docs.rs/differential-dataflow"
+homepage = "https://github.com/TimelyDataflow/differential-dataflow"
+repository = "https://github.com/TimelyDataflow/differential-dataflow.git"
+keywords = ["differential", "dataflow"]
+license = "MIT AND BUSL-1.1"
+readme = "README.md"
+
+
+[dependencies]
+
